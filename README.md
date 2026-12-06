@@ -44,6 +44,7 @@ Its official page is https://github.com/mrlnfchs/homebrew-seekfm
    If a check fails, don't open the app and don't work around it. Show me the output.
 5. Run: open -a /Applications/SeekFM.app
 6. Tell me what's left for me: macOS asks whether SeekFM may control Music, and I have to click OK myself.
+   It may also ask for access to Apple Music, for my playlists' covers. That one is optional.
    Then I swipe with two fingers over the player to change stations.
 
 Don't use sudo and don't change any security settings: neither is needed.
@@ -56,6 +57,7 @@ Don't use sudo and don't change any security settings: neither is needed.
 1. Open the DMG and drag **SeekFM** onto **Applications**.
 2. Open SeekFM from Applications. It lives in the menu bar.
 3. The first time, macOS asks whether SeekFM may control **Music**. Click **OK**: that's how SeekFM plays your stations.
+   It also asks for access to **Apple Music**, for your playlists' covers. If you say no, stations get a mosaic of album covers.
 
 The beta is signed and notarized by Apple, so it opens without warnings.
 
