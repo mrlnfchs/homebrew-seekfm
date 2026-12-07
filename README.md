@@ -25,11 +25,19 @@ Already dragged an older beta onto Applications? Add `--force` to replace it. Yo
 
 ### Let your AI agent do it
 
-Copy this prompt (the button at its top right) into Claude Code, Codex or another agent that can run commands on your Mac:
+Copy this prompt (the button at its top right) into Claude Code, Codex or another agent that can run commands on your Mac.
+A normal chat, like ChatGPT or Claude, takes you through it step by step:
 
 ```text
 Install the SeekFM beta on this Mac. SeekFM is a menu bar app that turns Apple Music playlists into radio stations.
 Its official page is https://quickbrownfuchs.com/seekfm/
+
+If you can't run commands on my Mac, say so and guide me instead: one small step at a time, in plain words, and wait
+until I tell you it worked. First I check in Apple menu › About This Mac that it has an Apple chip (M1 or later) and
+macOS 14 or later. Then I download SeekFM from https://quickbrownfuchs.com/seekfm/download, open the file, drag SeekFM onto
+Applications and open it from there. After that, tell me what step 6 says.
+
+If you can run commands, do this:
 
 1. Check that this Mac has Apple silicon (`uname -m` says arm64) and macOS 14 or later (`sw_vers -productVersion`).
    If not, stop and tell me: the beta won't run here.
