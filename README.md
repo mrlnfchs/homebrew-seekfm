@@ -6,7 +6,10 @@ SeekFM turns your playlists into stations you tune between with a two-finger swi
 Every station keeps "broadcasting" while you're away, so when you come back you drop in mid-song,
 just like real radio.
 
-This repo is where the SeekFM beta lives. There's no code here, only the builds.
+**Website: [quickbrownfuchs.com/seekfm](https://quickbrownfuchs.com/seekfm/)**, with the [download](https://quickbrownfuchs.com/seekfm/download),
+the [guide](https://quickbrownfuchs.com/seekfm/guide) and the [feedback form](https://quickbrownfuchs.com/seekfm/feedback).
+
+This repo is for installing SeekFM with Homebrew. There's no code here, only the builds.
 
 ## Install
 
@@ -26,7 +29,7 @@ Copy this prompt (the button at its top right) into Claude Code, Codex or anothe
 
 ```text
 Install the SeekFM beta on this Mac. SeekFM is a menu bar app that turns Apple Music playlists into radio stations.
-Its official page is https://github.com/mrlnfchs/homebrew-seekfm
+Its official page is https://quickbrownfuchs.com/seekfm/
 
 1. Check that this Mac has Apple silicon (`uname -m` says arm64) and macOS 14 or later (`sw_vers -productVersion`).
    If not, stop and tell me: the beta won't run here.
@@ -34,8 +37,8 @@ Its official page is https://github.com/mrlnfchs/homebrew-seekfm
    My stations and settings are stored elsewhere, so don't delete anything in ~/Library.
 3. If Homebrew is installed, run: brew install --cask mrlnfchs/seekfm/seekfm
    (add --force only if I agreed to replace an existing copy).
-   If Homebrew isn't installed, don't install it just for this. Instead, download the .dmg from
-   https://github.com/mrlnfchs/homebrew-seekfm/releases/latest into a temporary folder, mount it,
+   If Homebrew isn't installed, don't install it just for this. Instead, download
+   https://quickbrownfuchs.com/seekfm/SeekFM-beta.dmg into a temporary folder, mount it,
    copy SeekFM.app to /Applications, then unmount it and delete the download.
 4. Check the installed app before you open it:
    codesign --verify --deep --strict /Applications/SeekFM.app
@@ -52,7 +55,7 @@ Don't use sudo and don't change any security settings: neither is needed.
 
 ### Download
 
-**[Get the latest beta](https://github.com/mrlnfchs/homebrew-seekfm/releases/latest)**: download the `.dmg` under *Assets*.
+**[Download the latest beta](https://quickbrownfuchs.com/seekfm/download)** from the website.
 
 1. Open the DMG and drag **SeekFM** onto **Applications**.
 2. Open SeekFM from Applications. It lives in the menu bar.
@@ -68,13 +71,14 @@ The beta is signed and notarized by Apple, so it opens without warnings.
 
 With Homebrew: `brew update && brew upgrade --cask seekfm`.
 
-Otherwise, download the new one and replace the old app: there's no automatic update in the beta yet. To get an email when a new beta is out, click **Watch** at the top of this page,
+Otherwise, [download the new one](https://quickbrownfuchs.com/seekfm/download) and replace the old app: there's no automatic
+update in the beta yet. To get an email when a new beta is out, click **Watch** at the top of this page,
 then **Custom › Releases**.
 
 ## Feedback
 
-Found a bug or have an idea? [Open an issue](https://github.com/mrlnfchs/homebrew-seekfm/issues/new) and say which beta you're on
-(the release name, like "0.1 beta 1"). No GitHub account? Use **Settings › General › Feedback** in SeekFM.
+Found a bug or have an idea? [Write it here](https://quickbrownfuchs.com/seekfm/feedback), no account needed, or use
+**Settings › General › Feedback** in SeekFM.
 
 ## Privacy
 
