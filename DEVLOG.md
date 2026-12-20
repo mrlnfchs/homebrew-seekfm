@@ -1,0 +1,66 @@
+# Dev log
+
+What I'm building on SeekFM, newest first. SeekFM turns your Apple Music playlists into radio stations, on the Mac
+and soon on the iPhone. Every Mac beta is on the [Releases page](https://github.com/mrlnfchs/homebrew-seekfm/releases).
+The iPhone app isn't out yet. What's written about it here is in my test version.
+
+Missing something, or found a bug? [Tell me](https://quickbrownfuchs.com/seekfm/feedback), no account needed.
+
+## 20 December 2026: beta 10, one radio on all your devices
+
+I started the same station on two devices and heard two different songs. That's not how radio works, so this one is
+about making SeekFM one radio, wherever you listen.
+
+**Mac, beta 10**
+- **Same station, same song.** With iCloud sync on, a station is at the same song and the same second on your Mac and
+  your iPhone. Whatever is already playing never jumps; it catches up the next time you tune in.
+- **The radio in the logo.** When your iPhone plays, the little radio in the SeekFM logo sits in an iPhone. One click and
+  the Mac steers it, another one and you're back.
+- **Full screen:** a glass clock, and a black pill that tells you when your iPhone plays.
+- **Glass covers** have a round edge now that bends the picture, like a real piece of glass.
+- **Covers Only** is smaller and calms down to three covers when you leave it alone.
+- **A short guide** on the first start. You can open it again from Settings.
+- **Lighter and quicker:** the title in the menu bar needs a lot less processor time, and tuning no longer waits while
+  SeekFM looks through your library.
+- **Fixed:** the player could stay invisible after its monitor was unplugged, a second "Main" dial could appear through
+  iCloud, and a random roll no longer spins back as it lands.
+
+**iPhone, test build 7**
+- The remote for your Mac grows out of a small black pill and melts onto your screen's own colors. A swipe up puts it away.
+- Sideways there's a big glass clock with the song beside large covers.
+- With the phone charging on its side, SeekFM has its own look in StandBy (Pro).
+- A first Apple Watch app: big covers on your wrist that steer the iPhone. I don't own a Watch, so it has only run in the
+  simulator so far. If you wear one, I'd love to hear how it goes.
+
+## 20 December 2026: beta 9, Apple Music Radio and nothing but covers
+
+- Apple's live radio channels are a dial of their own.
+- Your stats are free, with a yearly recap you can share. With iCloud they add up with your iPhone's.
+- New swipe styles (Pro): Liquid Switch, Glass Bar and Liquid Glass.
+- Covers Only (Pro): no window and no buttons, just your stations on the desktop.
+- A station can wear a color from its own cover (Pro).
+
+## 16 December 2026: beta 8, every station is free
+
+- I took the limit away: every station and every dial is free. Pro is for the extras.
+- Lavender and Green are the free looks, and the app icon has its own styles.
+- Desktop widgets: On Air and Roll the Dial.
+- A calmer player that you can drag by any empty spot.
+
+## 7 December 2026: beta 7, buttons that press in
+
+- Play and Stop press in like the keys on a car radio.
+- The switch sound comes almost with the cover, and the music right after it.
+- Downloads and feedback moved to [quickbrownfuchs.com/seekfm](https://quickbrownfuchs.com/seekfm/).
+- Beta testers can get their free Pro license.
+
+## 6 December 2026: the first six betas
+
+The beta went out, and I spent the day fixing what I noticed.
+
+- **Beta 1:** playlists as stations that keep "broadcasting" while you're away, dials, full screen, stats, Siri.
+- **Beta 2:** volume in the player, one Play button that turns into Stop, and a faster dice.
+- **Beta 3:** a lighter download.
+- **Beta 4:** switching dials takes about 2 seconds. With big playlists it could take 18.
+- **Beta 5:** take any color on your screen for your theme.
+- **Beta 6:** your own switch sound, shuffle in the player, and tips for new users.

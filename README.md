@@ -10,6 +10,7 @@ just like real radio.
 the [guide](https://quickbrownfuchs.com/seekfm/guide) and the [feedback form](https://quickbrownfuchs.com/seekfm/feedback).
 
 This repo is for installing SeekFM with Homebrew. There's no code here, only the builds.
+What's new and what I'm working on is in the **[dev log](DEVLOG.md)**.
 
 ## Install
 
