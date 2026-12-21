@@ -6,6 +6,23 @@ The iPhone app isn't out yet. What's written about it here is in my test version
 
 Missing something, or found a bug? [Tell me](https://quickbrownfuchs.com/seekfm/feedback), no account needed.
 
+## 21 December 2026: beta 11, tell it what you want to hear
+
+Building a dial meant picking playlists from a long list. On the iPhone you can now just say what you want.
+
+**iPhone, test build 8**
+- **Describe a Dial (beta):** type "jazz and soul" and the playlists that fit land on a new dial, for you to adjust. Apple's
+  model on the iPhone does the picking, so nothing leaves your phone. Genres work well, moods are hit and miss.
+- **Dice in the remote:** roll your Mac to a random station from the couch. Tap an empty spot to see what's up next there.
+- **App icon:** Glass and Day & Night can follow your Home Screen, or stay day or night. The On Air icon is gone for now.
+- Remove a station from a dial in its … menu.
+
+**Mac, beta 11**
+- **The right-click menu** had grown into a long list. Now the song comes first, then the station, and the rest sits in submenus.
+- **Fixed:** a playlist you sorted your own way in Music started at the same song on both devices and then went its own way
+  on the iPhone. Now the iPhone follows the Mac's order.
+- A new app icon in lavender, and a finer edge on the glass covers.
+
 ## 20 December 2026: beta 10, one radio on all your devices
 
 I started the same station on two devices and heard two different songs. That's not how radio works, so this one is
