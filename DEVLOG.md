@@ -6,6 +6,21 @@ The iPhone app isn't out yet. What's written about it here is in my test version
 
 Missing something, or found a bug? [Tell me](https://quickbrownfuchs.com/seekfm/feedback), no account needed.
 
+## 21 December 2026: beta 14, a screen saver
+
+Full screen could already open on its own when you step away. It looked nice, but it kept drawing moving colors for nobody.
+Now it's a real screen saver: dark and quiet.
+
+**Mac, beta 14**
+- **Screen saver (Pro):** only the covers, the song and the time, on black. In my measurement, drawing it took about 0.06 % of
+  a processor core, where full screen took about 9 %. Your display stays on, as before.
+- **Any key, click or movement of the mouse ends it,** and so does stopping the radio.
+- **A radio dial in Settings** sets how long it waits, from 1 to 5 minutes.
+- **Moving covers** also move while the Mac steers an iPhone.
+
+**iPhone, test build 10**
+- **Moving covers in the remote,** too: when the iPhone steers a Mac, the station's cover moves there as well.
+
 ## 21 December 2026: beta 13, covers that move
 
 I wanted Apple Music's animated album covers in SeekFM. Apple doesn't give those to other apps, so I built my own version:
