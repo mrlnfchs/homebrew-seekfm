@@ -6,6 +6,24 @@ The iPhone app isn't out yet. What's written about it here is in my test version
 
 Missing something, or found a bug? [Tell me](https://quickbrownfuchs.com/seekfm/feedback), no account needed.
 
+## 21 December 2026: beta 13, covers that move
+
+I wanted Apple Music's animated album covers in SeekFM. Apple doesn't give those to other apps, so I built my own version:
+your stations can have moving covers, made from your own videos.
+
+**Mac, beta 13**
+- **Moving covers (Pro):** choose, drop or paste a video or GIF as a station's cover. SeekFM makes a square clip of up to ten
+  seconds out of it, without sound, and it moves while that station plays.
+- **Your own covers sync over iCloud.** Set one on one device and it shows up on the others. They're in your private iCloud,
+  where I can't see them. You can turn sync off in Settings.
+- **Fixed: the wrong song.** One old song stayed on every station I tuned to, while Music played the right ones. macOS stops
+  passing on Music's messages once SeekFM was in front and you click into another app. It passes them on now.
+- **Fixed:** at full volume, the strip in full screen now really fills up.
+
+**iPhone, test build 9**
+- **Moving covers** there, too, also from Live Photos. "Moving Cover…" is in a station's … menu.
+- **Sharper covers** when the iPhone steers your Mac.
+
 ## 21 December 2026: beta 12, SeekFM moves into the sandbox
 
 You won't see much of this one. SeekFM now runs in Apple's App Sandbox, which the Mac App Store asks for. I want to be able
