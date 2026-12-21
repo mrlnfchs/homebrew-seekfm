@@ -6,6 +6,18 @@ The iPhone app isn't out yet. What's written about it here is in my test version
 
 Missing something, or found a bug? [Tell me](https://quickbrownfuchs.com/seekfm/feedback), no account needed.
 
+## 21 December 2026: beta 12, SeekFM moves into the sandbox
+
+You won't see much of this one. SeekFM now runs in Apple's App Sandbox, which the Mac App Store asks for. I want to be able
+to offer it there one day, and it's a good idea anyway: a radio has no business in your documents.
+
+**Mac, beta 12**
+- **Only what it needs:** SeekFM can play your music and read your library, but not change it. It sees its own files and the
+  pictures you choose for your stations.
+- **Your stations come along.** SeekFM copies them over the first time you open it. On my own Mac, the first try started
+  empty because macOS skipped the move, so SeekFM now does it itself and leaves the old data where it was.
+- **Full screen** can't see when your screen saver starts anymore. If that's sooner, the screen saver wins.
+
 ## 21 December 2026: beta 11, tell it what you want to hear
 
 Building a dial meant picking playlists from a long list. On the iPhone you can now just say what you want.

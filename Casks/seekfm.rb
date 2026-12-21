@@ -1,6 +1,6 @@
 cask "seekfm" do
-  version "0.1-beta.11"
-  sha256 "2756c83a5bc5bb1e0a0ebeeacc7258527852f0591d8320f0d12c53346d52744e"
+  version "0.1-beta.12"
+  sha256 "bc14d800f777afe1a0ad8d19930b4e4e6999ce74c864abd4ecddd57561b2fb31"
 
   url "https://github.com/mrlnfchs/homebrew-seekfm/releases/download/v#{version}/SeekFM-#{version.major_minor}.dmg"
   name "SeekFM"
@@ -22,6 +22,7 @@ cask "seekfm" do
 
   zap trash: [
     "~/Library/Application Support/SeekFM",
+    "~/Library/Containers/com.marlonfuchs.seekfm",
     "~/Library/Preferences/com.marlonfuchs.seekfm.plist",
   ]
 end
