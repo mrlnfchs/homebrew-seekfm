@@ -6,6 +6,29 @@ The iPhone app isn't out yet. What's written about it here is in my test version
 
 Missing something, or found a bug? [Tell me](https://quickbrownfuchs.com/seekfm/feedback), no account needed.
 
+## 30 December 2026: beta 15, one volume and a calmer look
+
+Music has its own volume slider, and so does the Mac. Now SeekFM needs only one: your Mac's volume keys control the music.
+And the hard shadows under covers and buttons are gone.
+
+**Mac, beta 15**
+- **One volume:** the volume keys control the music, also on an AirPlay speaker while only that one plays.
+- **A gear for Settings** in the player and in full screen.
+- **Flat covers and buttons** in Lavender, Green and Custom. Glass keeps its own look.
+- **Covers go pale** while no music plays, and come a touch closer when you point at them.
+- **Playlists without a picture** get a cover with their name on a color of its own.
+- **More private:** a device you haven't allowed only learns your device's name and whether something plays. Before, it could
+  see the song and the names of your stations.
+- **The fade-in alarm** turns the Mac up if it's muted or almost silent.
+- **Shorter right-click menus.**
+- **Fixed:** with a dark color of your own, the dial on the medium desktop widget was unreadable.
+
+**iPhone, test build 11**
+- **The same flat look,** also in the widgets and on the Apple Watch, and the same pale covers.
+- **Made to fit CarPlay:** the widgets and the Live Activity. I've only tried it in Apple's CarPlay Simulator so far.
+- **Covers tilt less** when you move the iPhone.
+- **Fixed:** switching to a station on another dial from a widget no longer ends the Live Activity.
+
 ## 21 December 2026: beta 14, a screen saver
 
 Full screen could already open on its own when you step away. It looked nice, but it kept drawing moving colors for nobody.
