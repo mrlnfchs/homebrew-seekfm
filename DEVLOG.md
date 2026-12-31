@@ -6,6 +6,25 @@ The iPhone app isn't out yet. What's written about it here is in my test version
 
 Missing something, or found a bug? [Tell me](https://quickbrownfuchs.com/seekfm/feedback), no account needed.
 
+## 31 December 2026: beta 16, your own color
+
+I went through every setting and asked what someone new should start with. The answer to the first one: a color of their own.
+
+**Mac, beta 16**
+- **Your own color,** free also after the beta. It's Glass's accent and the recap's background too.
+- **Green & Lavender** are one look now: green by day, a quieter lavender while the Mac is dark.
+- **Glass is Apple's own glass,** light and dark. I had built a dark one with grain, and next to the Mac's own menus it looked wrong.
+- **A new guide** that lets you try on the looks.
+- **Full screen widgets** can be dragged, swapped and replaced. New users start with three of them.
+- **A button for Apple Music's Equalizer,** which is hard to find in Music itself.
+- **Preview Now** for the screen saver.
+- **No more dice:** the random station has a new icon, and the roll ends like an old TV switching off.
+- **The On Air app icon is gone.**
+
+**iPhone, test build 12**
+- **The same looks, guide and random station,** also in the widgets and on the Apple Watch.
+- **The start chime** should stay quiet in silent mode. I've only tried it in the simulator, which has no silent switch.
+
 ## 30 December 2026: beta 15, one volume and a calmer look
 
 Music has its own volume slider, and so does the Mac. Now SeekFM needs only one: your Mac's volume keys control the music.
