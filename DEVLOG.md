@@ -6,6 +6,23 @@ The iPhone app isn't out yet. What's written about it here is in my test version
 
 Missing something, or found a bug? [Tell me](https://quickbrownfuchs.com/seekfm/feedback), no account needed.
 
+## 1 January 2027: beta 17, a clock made of glass
+
+The Mac got a small beta this time. Most of the last two days went into the iPhone, the iPad and a phone that folds.
+
+**Mac, beta 17**
+- **A clock of thick glass** in full screen. It bends the colors behind it, and its digits flip when the minute changes.
+- **The random station** ends like a real old TV switching off. I measured one frame by frame.
+- **New playlists** show up in Settings right away, not a minute later.
+
+**iPhone and iPad, test builds 13 to 17**
+- **SeekFM runs on the iPad,** with the Mac's full screen when it lies on its side.
+- **Share a dial:** send one to a friend, and its playlists land in their library.
+- **Tap an empty spot** on an upright iPhone: the buttons leave and the cover glides to the middle. Another tap brings them back.
+- **The iPhone Duo** has its own layouts: closed, open, and half open like a book or a laptop. I've only seen them in Apple's simulator.
+- **The Apple Watch remote** is nothing but big covers now.
+- **The glass clock** is there too, when you turn the phone or iPad on its side.
+
 ## 31 December 2026: beta 16, your own color
 
 I went through every setting and asked what someone new should start with. The answer to the first one: a color of their own.

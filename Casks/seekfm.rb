@@ -1,6 +1,6 @@
 cask "seekfm" do
-  version "0.1-beta.16"
-  sha256 "7f6332d7cca054ca25a1f6e125815b5a2d1bc1b994bee702911429f7f04af260"
+  version "0.1-beta.17"
+  sha256 "8901f57c9a3710551d34b223a0e4f438a8491698f160ae63477ed6cbc82eb38d"
 
   url "https://github.com/mrlnfchs/homebrew-seekfm/releases/download/v#{version}/SeekFM-#{version.major_minor}.dmg"
   name "SeekFM"
