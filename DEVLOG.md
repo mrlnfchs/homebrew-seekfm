@@ -6,6 +6,19 @@ The iPhone app isn't out yet. What's written about it here is in my test version
 
 Missing something, or found a bug? [Tell me](https://quickbrownfuchs.com/seekfm/feedback), no account needed.
 
+## 2 January 2027: beta 18, Siri finally listens
+
+I asked Siri on my iPhone for a station, and it told me SeekFM hasn't added support for that. It had, just not in the place Siri looks. Now it has.
+
+**Mac, beta 18**
+- **Ask Siri for a whole dial:** "Play my Morning dial on SeekFM". It's an action in the Shortcuts app, too.
+- **The Default icon**, called Dynamic before, is flat in every color.
+
+**iPhone and iPad, test build 18**
+- **Siri plays your stations and dials by name.** The first time, it asks once if it may use SeekFM's data.
+- **The music stays on** when you switch with Siri while something plays. iOS used to pause the new station the moment Siri closed.
+- **The app icon** is flat, in the color you pick.
+
 ## 1 January 2027: beta 17, a clock made of glass
 
 The Mac got a small beta this time. Most of the last two days went into the iPhone, the iPad and a phone that folds.
